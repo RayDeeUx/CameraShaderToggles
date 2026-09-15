@@ -1,17 +1,17 @@
 {
-	"geode": "5.0.0-beta.4",
+	"geode": "5.10.1",
 	"gd": {
 		"mac": "2.2081",
 		"win": "2.2081",
 		"ios": "2.2081",
 		"android": "2.2081"
 	},
-	"version": "v1.4.4",
+	"version": "v1.4.5",
 	"id": "raydeeux.camerashadertoggles",
 	"name": "CameraShaderToggles",
 	"developer": "RayDeeUx",
 	"description": "Individual toggles for each type of camera/shader trigger during gameplay.",
-	"repository": "https://github.com/RayDeeUx/CameraShaderToggles",
+	"repository": "https://codeberg.org/RayDeeUx/CameraShaderToggles",
 	"settings": {
 		"enabled": {
 			"name": "Enabled",

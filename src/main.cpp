@@ -52,7 +52,10 @@ const static std::map<int, std::string> areaIDToSetting = {
 
 class $modify(MyEffectGameObject, EffectGameObject) {
 	void triggerObject(GJBaseGameLayer* gjbgl, int p1, gd::vector<int> const* p2) {
-		if (!PlayLayer::get() || !Mod::get()->getSettingValue<bool>("enabled")) { return EffectGameObject::triggerObject(gjbgl, p1, p2); }
+		if (!PlayLayer::get() || !Mod::get()->getSettingValue<bool>("enabled")) {
+			return EffectGameObject::triggerObject(gjbgl, p1, p2);
+		}
+
 		const int id = this->m_objectID;
 
 		const bool cameraMap = cameraIDToSetting.contains(id);
@@ -73,11 +76,14 @@ class $modify(MyEffectGameObject, EffectGameObject) {
 
 class $modify(MyCameraTriggerGameObject, CameraTriggerGameObject) {
 	void triggerObject(GJBaseGameLayer* gjbgl, int p1, gd::vector<int> const* p2) {
-		if (!PlayLayer::get() || !Mod::get()->getSettingValue<bool>("enabled"))
+		if (!PlayLayer::get() || !Mod::get()->getSettingValue<bool>("enabled")) {
 			return CameraTriggerGameObject::triggerObject(gjbgl, p1, p2);
+		}
+
 		const int id = this->m_objectID;
-		if (!cameraIDToSetting.contains(id) || !Mod::get()->getSettingValue<bool>(cameraIDToSetting.find(id)->second))
+		if (!cameraIDToSetting.contains(id) || !Mod::get()->getSettingValue<bool>(cameraIDToSetting.find(id)->second)) {
 			return CameraTriggerGameObject::triggerObject(gjbgl, p1, p2);
+		}
 	}
 };
 
