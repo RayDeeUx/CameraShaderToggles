@@ -1,4 +1,6 @@
 # CameraShaderToggles Changelog
+## v1.4.6
+- 2.2091 as a game update was a net negative.
 ## v1.4.5
 - Minor refactors.
 ## v1.4.4

@@ -51,7 +51,7 @@ const static std::map<int, std::string> areaIDToSetting = {
 };
 
 class $modify(MyEffectGameObject, EffectGameObject) {
-	void triggerObject(GJBaseGameLayer* gjbgl, int p1, gd::vector<int> const* p2) {
+	void triggerObject(GJBaseGameLayer* gjbgl, int p1, std::vector<int> const* p2) {
 		if (!PlayLayer::get() || !Mod::get()->getSettingValue<bool>("enabled")) {
 			return EffectGameObject::triggerObject(gjbgl, p1, p2);
 		}
@@ -75,7 +75,7 @@ class $modify(MyEffectGameObject, EffectGameObject) {
 };
 
 class $modify(MyCameraTriggerGameObject, CameraTriggerGameObject) {
-	void triggerObject(GJBaseGameLayer* gjbgl, int p1, gd::vector<int> const* p2) {
+	void triggerObject(GJBaseGameLayer* gjbgl, int p1, std::vector<int> const* p2) {
 		if (!PlayLayer::get() || !Mod::get()->getSettingValue<bool>("enabled")) {
 			return CameraTriggerGameObject::triggerObject(gjbgl, p1, p2);
 		}
