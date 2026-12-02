@@ -1,6 +1,6 @@
 #include <Geode/modify/CameraTriggerGameObject.hpp>
 #include <Geode/modify/EffectGameObject.hpp>
-#include <ninxout.options_api/include/API.hpp>
+#include <ninxout.options_api/API.hpp>
 
 using namespace geode::prelude;
 
