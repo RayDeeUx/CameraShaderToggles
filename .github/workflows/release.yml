@@ -42,7 +42,7 @@ jobs:
           # build-config: RelWithDebInfo
           # export-pdb: true
           # bindings: RayDeeUx/bindings
-          # bindings-ref: "foobar"
+          bindings-ref: "d0cd7abde8d259fd6bece42e1ca21a9b527e79e2"
           combine: true
           target: ${{ matrix.config.target }}
 
